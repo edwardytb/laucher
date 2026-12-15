@@ -1,0 +1,12 @@
+{
+  "activo": true,
+  "nombre": "Testeo Dungeons",
+  "tipo": "testeo",
+  "ip": "play.advaria.com",
+  "puerto": 19132,
+  "mensaje": "Testeo abierto hasta las 8 PM",
+  "novedades": {
+    "titulo": "Novedades de Advaria",
+    "texto": "Nuevo testeo de mazmorras este fin de semana.\nReporta fallos en Discord."
+  }
+}
